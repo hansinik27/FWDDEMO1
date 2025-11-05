@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Basic Web Project</title>
+
+    <!-- 🔹 INTERNAL CSS Example -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 60%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        a {
+            display: block;
+            margin-top: 20px;
+            color: darkblue;
+        }
+
+        /* To show external-like CSS effect using class */
+        .external-example {
+            color: green;
+            background-color: #e5ffe5;
+            padding: 10px;
+            border-radius: 8px;
+            width: 60%;
+            margin: 10px auto;
+        }
+
+        /* Page navigation visibility */
+        section {
+            display: none;
+        }
+
+        #page1:target,
+        #page2:target,
+        #page3:target,
+        #page4:target {
+            display: block;
+        }
+
+        /* Default visible page */
+        #page1 {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🔸 PAGE 1: Welcome Page -->
+    <section id="page1">
+        <h1>Welcome to My Basic Web Project</h1>
+        <p>This simple project contains contact details, a weekly schedule, and examples of CSS.</p>
+        <a href="#page2">Go to Contact Details →</a>
+    </section>
+
+    <!-- 🔸 PAGE 2: Contact Details -->
+    <section id="page2">
+        <h1>My Contact Details</h1>
+        <p><b>Name:</b> Aarav Mehta</p>
+        <p><b>Email:</b> aarav.mehta23@gmail.com</p>
+        <p><b>Phone:</b> +91 98234 56789</p>
+        <p><b>Address:</b> 42, Lake View Road, Mumbai, India</p>
+        <p><b>Instagram:</b> @aarav_creates</p>
+        <a href="#page3">Go to Weekly Table →</a>
+    </section>
+
+    <!-- 🔸 PAGE 3: Weekly Table -->
+    <section id="page3">
+        <h1>My Weekly Schedule</h1>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Activity</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Learn HTML</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Practice CSS</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Mini Project</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Learn JavaScript</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Review Topics</td>
+            </tr>
+        </table>
+        <a href="#page4">Go to CSS Examples →</a>
+    </section>
+
+    <!-- 🔸 PAGE 4: CSS Examples -->
+    <section id="page4">
+        <h1>Examples of External, Internal & Inline CSS</h1>
+
+        <!-- INLINE CSS Example -->
+        <p style="color: red; font-weight: bold;">
+            🔴 This text uses <b>Inline CSS</b> (style added directly in the tag).
+        </p>
+
+        <!-- INTERNAL CSS Example -->
+        <p>
+            🔵 This text color and font are styled using <b>Internal CSS</b> (from &lt;style&gt; inside &lt;head&gt;).
+        </p>
+
+        <!-- EXTERNAL CSS Example (Simulated by a class, you can move it to style.css later) -->
+        <div class="external-example">
+            🟢 This text is styled using a <b>class selector</b> — similar to <b>External CSS</b>.
+            <br>(You can copy this class into a separate file like <code>style.css</code> for real external CSS.)
+        </div>
+
+        <a href="#page1">← Back to Home</a>
+    </section>
+
+</body>
+</html>
